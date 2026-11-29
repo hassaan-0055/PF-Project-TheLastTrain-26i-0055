@@ -8,7 +8,7 @@ const int TOTAL_ROOMS = 20;
 
 // --- Resource Pools ---
 const int MAX_ENERGY = 100;
-const int MAX_TIME = 50;
+const int MAX_TIME = 100;   // spec section 4: Energy and Time are clamped to 0..100
 const int INITIAL_ENERGY = 100;
 const int INITIAL_TIME = 50;
 const int INITIAL_SCORE = 0;
@@ -54,5 +54,14 @@ const int SCORE_INSTALL_FUSE        = 20;
 const int SCORE_LIFT_PASS           = 20;
 const int SCORE_PREPARE_TRAIN       = 100;
 const int SCORE_MISSION_VICTORY     = 100;
+const int SCORE_MAXIMUM             = 520;
+const int EMERGENCY_TRIPS_PER_CARD  = 3;
+
+// --- Relative File Paths ---
+const char* const PATH_BUILDING      = "./data/building.txt";
+const char* const PATH_INITIAL_STATE = "./data/initial-state.txt";
+const char* const PATH_SAVEGAME      = "./out/savegame.txt";
+const char* const PATH_SUMMARY       = "./out/game_summary.txt";
+const char* const PATH_AUDIT         = "./out/session_audit.txt";
 
 #endif // CONFIG_H

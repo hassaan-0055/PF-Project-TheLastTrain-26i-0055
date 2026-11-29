@@ -24,4 +24,8 @@ void writeGameSummaryReport(const char* filename,
                             int score, int remainingEnergy, int remainingTime,
                             const bool objectives[NUM_OBJECTIVES], bool victory);
 
+bool resetAuditLog(const char* filename);
+bool appendAuditEntry(const char* filename, int floor, int room, const char* command,
+                      bool accepted, int energy, int time, int score);
+
 #endif // LOGGER_H

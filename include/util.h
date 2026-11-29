@@ -7,5 +7,7 @@ void trimWhitespace(char* str);
 bool stringEquals(const char* a, const char* b);
 void printHeader(const char* title);
 void clearScreen();
+void toUpperCase(char* str);
+bool parseRoomId(const char* text, int& floor, int& room);
 
 #endif // UTIL_H
