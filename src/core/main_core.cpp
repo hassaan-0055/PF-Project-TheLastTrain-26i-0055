@@ -4,7 +4,8 @@
 #include "viewer_iface.h"
 #include <iostream>
 
-int main() {
+// Usage: ./last_train [initial-state file]   (default ./data/initial-state.txt)
+int main(int argc, char* argv[]) {
     // Player State Primitives
     int playerFloor = 1;
     int playerRoom = 1;
@@ -12,7 +13,7 @@ int main() {
     int time = INITIAL_TIME;
     int score = INITIAL_SCORE;
     
-    char inventory[MAX_INVENTORY_CAPACITY];
+    char inventory[MAX_INVENTORY_CAPACITY] = { ENT_NONE };
     int inventoryCount = 0;
     int emergencyTripsLeft = 0;
 
@@ -22,10 +23,10 @@ int main() {
     // Building Connectivity & Entity Parallel Matrices
     char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1];
     char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM];
-    int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR] = { 0 };
+    int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR] = { { 0 } };
 
-    const char* mapFile = "data/building.txt";
-    const char* initStateFile = "data/initial-state.txt";
+    const char* mapFile = PATH_BUILDING;
+    const char* initStateFile = (argc > 1) ? argv[1] : PATH_INITIAL_STATE;
 
     if (!loadBuildingMap(mapFile, horizontalConn, roomEntities, entityCounts)) {
         std::cerr << "Error: Could not load " << mapFile << "\n";
