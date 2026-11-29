@@ -1,0 +1,89 @@
+THE LAST TRAIN - FINAL SESSION REPORT
+=====================================
+RESULT           : VICTORY
+FINAL SCORE      : 520 / 520
+REMAINING ENERGY : 7 / 100
+REMAINING TIME   : 23 / 100
+
+OBJECTIVE CHECKLIST
+  [X] Master Key collected
+  [X] Clue digit 4 found
+  [X] Clue digit 2 found
+  [X] Clue digit 7 found
+  [X] Cabinet unlocked (427)
+  [X] Train Key acquired
+  [X] Fuse collected
+  [X] Fuse installed at panel
+  [X] Lift Pass collected
+  [X] Lift 2 operational
+  [X] Passenger rescued
+  [X] Cat Carrier collected
+  [X] Cat secured
+  [X] Train prepared & boarded
+
+SESSION AUDIT (room, command, result, resources after)
+[F1-R2] START                  OK       E=100 T=100 S=  0
+[F1-R2] collect <              OK       E= 99 T= 99 S= 10
+[F1-R1] move F1-R1             OK       E= 96 T= 97 S= 10
+[F2-R1] move F2-R1             OK       E= 94 T= 96 S= 10
+[F3-R1] move F3-R1             OK       E= 92 T= 95 S= 10
+[F3-R2] move F3-R2             OK       E= 90 T= 94 S= 10
+[F3-R2] collect *              OK       E= 89 T= 93 S= 10
+[F3-R2] inspect                OK       E= 88 T= 92 S= 20
+[F3-R3] move F3-R3             OK       E= 85 T= 90 S= 20
+[F3-R4] move F3-R4             OK       E= 83 T= 89 S= 20
+[F3-R4] collect (              OK       E= 82 T= 88 S= 40
+[F3-R4] use *                  OK       E= 81 T= 87 S= 60
+[F3-R3] move F3-R3             OK       E= 79 T= 86 S= 60
+[F3-R2] move F3-R2             OK       E= 76 T= 84 S= 60
+[F3-R1] move F3-R1             OK       E= 74 T= 83 S= 60
+[F2-R1] move F2-R1             OK       E= 72 T= 82 S= 60
+[F2-R2] move F2-R2             OK       E= 70 T= 81 S= 60
+[F1-R3] move F1-R3             OK       E= 66 T= 78 S= 60
+[F1-R4] move F1-R4             OK       E= 64 T= 77 S= 60
+[F1-R4] collect )              OK       E= 88 T= 76 S= 60
+[F1-R4] collect )              OK       E=100 T= 75 S= 60
+[F1-R3] move F1-R3             OK       E= 98 T= 74 S= 60
+[F2-R3] move F2-R3             OK       E= 94 T= 71 S= 60
+[F2-R3] collect \              OK       E=100 T= 70 S= 60
+[F2-R4] move F2-R4             OK       E= 98 T= 69 S= 60
+[F4-R4] move F4-R4             OK       E= 94 T= 66 S= 60
+[F4-R3] move F4-R3             OK       E= 92 T= 65 S= 60
+[F4-R3] inspect                OK       E= 91 T= 64 S= 70
+[F4-R4] move F4-R4             OK       E= 89 T= 63 S= 70
+[F5-R4] move F5-R4             OK       E= 85 T= 60 S= 70
+[F5-R4] collect &              OK       E= 84 T= 74 S= 70
+[F5-R3] move F5-R3             OK       E= 81 T= 72 S= 70
+[F5-R3] collect @              OK       E= 80 T= 71 S= 70
+[F5-R4] move F5-R4             OK       E= 77 T= 69 S= 70
+[F2-R4] move F2-R4             OK       E= 73 T= 66 S= 70
+[F2-R3] move F2-R3             OK       E= 71 T= 65 S= 70
+[F1-R2] move F1-R2             OK       E= 67 T= 62 S= 70
+[F1-R1] move F1-R1             OK       E= 64 T= 60 S= 70
+[F2-R1] move F2-R1             OK       E= 62 T= 59 S= 70
+[F3-R1] move F3-R1             OK       E= 60 T= 58 S= 70
+[F3-R2] move F3-R2             OK       E= 58 T= 57 S= 70
+[F3-R3] move F3-R3             OK       E= 55 T= 55 S= 70
+[F3-R3] use @                  OK       E= 54 T= 54 S=170
+[F3-R2] move F3-R2             OK       E= 51 T= 52 S=170
+[F3-R1] move F3-R1             OK       E= 49 T= 51 S=170
+[F2-R1] move F2-R1             OK       E= 47 T= 50 S=170
+[F1-R1] move F1-R1             OK       E= 45 T= 49 S=170
+[F1-R2] move F1-R2             OK       E= 42 T= 47 S=170
+[F2-R3] move F2-R3             OK       E= 38 T= 44 S=170
+[F2-R4] move F2-R4             OK       E= 36 T= 43 S=170
+[F5-R4] move F5-R4             OK       E= 32 T= 40 S=170
+[F5-R3] move F5-R3             OK       E= 29 T= 38 S=170
+[F5-R2] move F5-R2             OK       E= 27 T= 37 S=170
+[F5-R1] move F5-R1             OK       E= 25 T= 36 S=170
+[F5-R1] inspect                OK       E= 24 T= 35 S=180
+[F4-R1] move F4-R1             OK       E= 22 T= 34 S=180
+[F4-R2] move F4-R2             OK       E= 19 T= 32 S=180
+[F4-R2] collect %              OK       E= 18 T= 31 S=180
+[F4-R1] move F4-R1             OK       E= 15 T= 29 S=180
+[F4-R1] use %                  OK       E= 14 T= 28 S=280
+[F5-R1] move F5-R1             OK       E= 12 T= 27 S=280
+[F5-R1] unlock 427             OK       E= 11 T= 26 S=310
+[F5-R1] collect ^              OK       E= 10 T= 25 S=320
+[F5-R2] move F5-R2             OK       E=  8 T= 24 S=320
+[F5-R2] use ^                  OK       E=  7 T= 23 S=520
