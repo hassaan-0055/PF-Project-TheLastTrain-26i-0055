@@ -1,0 +1,5 @@
+F1-R2
+collect <
+move F1-R1
+save
+quit

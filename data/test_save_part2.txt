@@ -1,0 +1,6 @@
+LOAD
+status
+move F2-R1
+move F3-R1
+move F3-R2
+quit

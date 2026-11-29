@@ -1,0 +1,23 @@
+F9-R9
+F4-R2
+move F4-R3
+move F3-R2
+collect 2
+collect @
+use %
+unlock 427
+collect %
+collect $
+move F4-R1
+move F5-R1
+unlock 427
+unlock 111
+collect ^
+move F5-R2
+use ^
+dance
+move
+collect
+status
+objectives
+quit
